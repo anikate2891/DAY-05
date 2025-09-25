@@ -6,4 +6,6 @@ GitHub: Many devloper doing works in a project at a same time and Collaborate wi
 
 Git:
 1. git init [start version Control]
-g
+2. git add.
+3. git commit -m "data" [Save the flie on that time]
+4.
